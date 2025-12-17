@@ -1,0 +1,166 @@
+body {
+  font-family: "Nunito", sans-serif;
+}
+header {
+  background: linear-gradient(
+      to bottom,
+      rgba(0, 0, 0, 0.3) 0%,
+      rgba(0, 0, 0, 0.7) 75%,
+      #000 100%
+    ),
+    url(../img/bg-masthead.jpg);
+  height: 100vh;
+}
+.navbar-brand {
+  padding: 0.5rem 0;
+  color: rgba(255, 255, 255, 0.5);
+  font-size: 20px;
+}
+.nav-link,
+.nav-link.active {
+  padding: 32px 24px !important;
+  color: rgba(255, 255, 255, 0.5) !important;
+}
+.hero {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  text-align: center;
+  min-height: calc(100vh - 80px);
+}
+h1 {
+  font-size: 2.5rem;
+  line-height: 2.5rem;
+  letter-spacing: 0.8rem;
+  text-transform: uppercase;
+  color: rgba(255, 255, 255, 0.5) !important;
+}
+h3 {
+  max-width: 20rem;
+  font-size: 1rem;
+  color: rgba(255, 255, 255, 0.5) !important;
+  line-height: 1.7;
+}
+.btn {
+  padding: 1.25rem 2rem;
+  font-size: 80%;
+  text-transform: uppercase;
+  letter-spacing: 0.15rem;
+}
+.about-section {
+  padding-top: 10rem 0 0;
+  background: linear-gradient(
+    to bottom,
+    #000 0%,
+    rgba(0, 0, 0, 0.9) 75%,
+    rgba(0, 0, 0, 0.8) 100%
+  );
+}
+.about-section h2 {
+  color: white;
+  font-size: 25px;
+}
+.about-section p {
+  color: rgba(255, 255, 255, 0.5) !important;
+  line-height: 1.7;
+  letter-spacing: 0.1rem;
+}
+.projects-section {
+  padding: 160px 24px;
+}
+.projects-section img {
+  width: 100%;
+  padding-bottom: 16px;
+}
+.projects-section h4 {
+  margin-bottom: 0.5rem;
+  font-weight: 500;
+  line-height: 1.2;
+  font-size: 20px;
+}
+.projects-section p {
+  padding: 32px;
+  color: #7c7c7d !important;
+  line-height: 1.5;
+  letter-spacing: 0.05rem;
+}
+.bg-black {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+.project-text {
+  padding: 20px;
+}
+.projects-section img {
+  width: 100%;
+  display: block;
+  padding-bottom: 0;
+}
+.signup {
+  padding: 5rem 0;
+  background: linear-gradient(
+      to bottom,
+      rgba(0, 0, 0, 0.1) 0%,
+      rgba(0, 0, 0, 0.5) 75%,
+      #000 100%
+    ),
+    url(../img/bg-signup.jpg) center/cover;
+}
+.signup i,
+.signup h2 {
+  font-size: 27px;
+}
+.signup input {
+  padding: 1.2rem 2rem;
+  margin-bottom: 20px;
+}
+.social{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    margin-top: 70px;
+}
+.social a i{
+  text-align: center;
+  height: 3rem;
+  width: 3rem;
+  background: #000;
+  border-radius: 100%;
+  line-height: 3rem;
+  color: rgba(255, 255, 255, 0.3);
+}
+.copy{
+    margin-top: 70px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.copy p{
+ color: rgb(214, 214, 214);
+}
+@media only screen and (min-width: 768px) {
+  h1 {
+    font-size: 6.5rem;
+  }
+  h3 {
+    max-width: 30rem;
+    font-size: 1.25rem;
+  }
+  .projects-section .col-lg-5 {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+  }
+  .projects-section .project-text1 {
+    padding: 0 0 0 2rem;
+    border-left: 0.5rem solid #64a19d;
+  }
+  .projects-section h4 {
+    font-size: 25px;
+  }
+}
